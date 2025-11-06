@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cloudflare AI Chat</title>
+  <style>
+    body { font: 16px system-ui, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; }
+    #log p { margin: 0 0 8px; }
+    .me { color: #1f6feb; } 
+    .bot { color: #0a0; }
+    #form { margin: 20px 0; }
+    #msg { padding: 8px; width: 70%; margin-right: 8px; }
+    button { padding: 8px 16px; cursor: pointer; }
+    #summary { margin-top: 30px; padding: 15px; background: #f5f5f5; border-radius: 8px; }
+    #summary h3 { margin-top: 0; }
+    #summary-content { white-space: pre-wrap; color: #555; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1>Cloudflare AI Chat</h1>
+  <p>Powered by Llama 3.3 70B on Workers AI</p>
+  
+  <div id="log"></div>
+  
+  <form id="form">
+    <input id="msg" placeholder="Type your message…" autofocus required />
+    <button type="submit">Send</button>
+    <button type="button" id="summaryBtn">Get Summary</button>
+  </form>
+
+  <div id="summary" class="hidden">
+    <h3> Conversation Summary</h3>
+    <div id="summary-content">Loading...</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
